@@ -1,0 +1,9 @@
+node_modules
+.coverage_html
+.coverage_changes_json
+.coverage
+.vscode
+**/.DS_Store
+.env
+.npmrc
+.branch-coverage-changes.md
